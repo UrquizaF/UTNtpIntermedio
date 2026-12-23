@@ -10,7 +10,7 @@
 /*Controla los estilos del titulo en el menu superior*/
 .titulo {
   border-style: solid;
-  border-color: #38bdf8;
+  border-color: #14213d;
   background-color: #14213d;
   font-family: "Orbitron";
   box-shadow: 10px 10px 150px 12px #020617;
@@ -23,8 +23,8 @@
   display: flex;
   border-style: solid;
   flex-direction: row;
-  background-color: #0f172a;
-  border: #7c3aed;
+  background-color: #14213d;
+  border: #14213d;
   justify-content: space-around;
   padding: 10px;
   font-family: "Orbitron";
@@ -33,13 +33,13 @@
 
 /*Controla los estilos de los botones del menu superior*/
 .botonera a {
-  margin: 1 2em;
-  padding: 10px;
+  margin: 1, 2em;
+  padding: 7px;
   border: 2px;
   border-style: solid;
-  border-color: #38bdf8;
-  background-color: #38bdf8;
-  color: #090d16;
+  border-color: #14213d;
+  background-color: #14213d;
+  color: #ffffff;
   font-weight: bold;
   transition-duration: 0.5s;
 }
@@ -47,11 +47,11 @@
 /*Efectos hover de los botones superiores*/
 a:hover {
   font-size: 150%;
-  background-color: #7c3aed;
-  border-color: #a78bfa;
+  background-color: #14213d;
+  border-color: #14213d;
   color: #f8fafc;
-  box-shadow: 0 8px 16px 0 rgba(124, 58, 237, 0.6);
-  transition-duration: 0.5s;
+  box-shadow: 0 8px 16px 0 #14213d;
+  transition-duration: 0.3s;
 }
 
 /*Remueve decoracion innecesaria de los links*/

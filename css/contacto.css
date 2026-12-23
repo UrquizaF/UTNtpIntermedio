@@ -76,7 +76,7 @@ select {
   box-sizing: border-box;
 }
 
-input[type="number"],
+input[type="numero"],
 select {
   width: 100%;
   padding: 12px;

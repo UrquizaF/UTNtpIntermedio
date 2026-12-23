@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Orbitron"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="./recursos-img/images/favicon.webp"
+      type="image/webp"
+      sizes="16x16"
+    />
+  </head>
+
+  <body>
+    <header class="menu">
+      <div class="titulo">
+        <h1>Outatime</h1>
+      </div>
+      <div class="botonera">
+        <a href="index.html">Inicio</a>
+        <a href="pasado.html">Pasado</a>
+        <a href="presente.html">Presente</a>
+        <a href="futuro.html">Futuro</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="formContainer">
+        <form action="" class="formBox">
+          <div class="formBody">
+            <label for="nombre">Nombre:</label><br />
+            <input type="text" id="nombre" name="nombre" /><br />
+
+            <label for="correo">E-mail:</label><br />
+            <input type="email" name="correo" id="correo" /><br />
+
+            <label for="telefono">Teléfono:</label><br />
+            <input type="numero" id="telefono" name="telefono" /><br />
+
+            <label for="Comentarios"
+              >¿Queres viajar en el DeLorean? Contactanos!</label
+            ><br />
+            <textarea
+              name="Comentarios"
+              id="Comentarios"
+              rows="4"
+              cols="45"
+              class="formTextarea"
+            ></textarea
+            ><br />
+
+            <label for="motivo">Destino del viaje:</label><br />
+            <select name="motivo" id="motivo">
+              <option value="pasado">Pasado (1885 / 1955)</option>
+              <option value="presente">Presente (1985)</option>
+              <option value="futuro">Futuro (2015)</option></select
+            ><br />
+
+            <input type="checkbox" name="letter" id="letter" />
+            <label for="letter">Quiero recibir novedades de Hill Valley</label
+            ><br />
+            <input type="submit" value="Enviar" class="formButton" />
+            <input type="reset" value="Limpiar" class="formButton" />
+          </div>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

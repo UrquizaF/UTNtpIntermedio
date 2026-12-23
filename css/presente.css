@@ -1,0 +1,59 @@
+/* Contenedor de tarjetas de presente */
+.cardContainer {
+  display: flex;
+}
+
+/* Tarjeta individual */
+.cardBox {
+  margin: 12px;
+  padding: 20px;
+  border: 4px;
+  border-style: solid;
+  border-color: rgb(45, 165, 224);
+  background-color: #16284a;
+  box-sizing: border-box;
+}
+
+/* Titulo de la tarjeta */
+.cardHeader {
+  color: rgb(45, 165, 224);
+  justify-content: center;
+  text-align: center;
+  font-family: "Orbitron";
+  font-size: 20px;
+  font-weight: 900;
+}
+
+/* Texto de la tarjeta */
+.cardBody {
+  color: aliceblue;
+  justify-content: center;
+  text-align: center;
+  font-family: "Orbitron";
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* Sombra de la foto */
+.cardImage {
+  box-shadow:
+    0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+/* Año al pie de la tarjeta */
+.cardFooter {
+  color: white;
+  justify-content: center;
+  text-align: center;
+  font-family: "Orbitron";
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .cardContainer {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,122 @@
+/*Controla los estilos del menu superior*/
+.menu {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  text-align: center;
+  letter-spacing: 5px;
+}
+
+/*Controla los estilos del titulo en el menu superior*/
+.titulo {
+  border-style: solid;
+  border-color: #38bdf8;
+  background-color: #14213d;
+  font-family: "Orbitron";
+  box-shadow: 10px 10px 150px 12px #020617;
+  font-weight: bolder;
+  color: #e0f2fe;
+}
+
+/*Controla los estilos de la botonera del menu superior*/
+.botonera {
+  display: flex;
+  border-style: solid;
+  flex-direction: row;
+  background-color: #0f172a;
+  border: #7c3aed;
+  justify-content: space-around;
+  padding: 10px;
+  font-family: "Orbitron";
+  font-size: 15px;
+}
+
+/*Controla los estilos de los botones del menu superior*/
+.botonera a {
+  margin: 1 2em;
+  padding: 10px;
+  border: 2px;
+  border-style: solid;
+  border-color: #38bdf8;
+  background-color: #38bdf8;
+  color: #090d16;
+  font-weight: bold;
+  transition-duration: 0.5s;
+}
+
+/*Efectos hover de los botones superiores*/
+a:hover {
+  font-size: 150%;
+  background-color: #7c3aed;
+  border-color: #a78bfa;
+  color: #f8fafc;
+  box-shadow: 0 8px 16px 0 rgba(124, 58, 237, 0.6);
+  transition-duration: 0.5s;
+}
+
+/*Remueve decoracion innecesaria de los links*/
+a:link {
+  text-decoration: none;
+}
+
+.imgButton {
+  display: contents;
+}
+
+/*Controla que imagen principal se ve, si la normal o la responsive*/
+.imgPrincipal {
+  display: block;
+}
+
+.imgResponsive {
+  display: none;
+}
+
+/*Controla los estilos de las cajas descriptivas de cada pagina*/
+.cajaDescripcion {
+  border: #38bdf8;
+  text-align: center;
+  margin-top: 1em;
+  border: 5px;
+  border-style: solid;
+  border-color: #64748b;
+  box-sizing: border-box;
+  min-width: 90%;
+  background-color: #1e293b;
+  font-family: "Orbitron";
+  font-size: 15px;
+  color: #e2e8f0;
+}
+
+/*Color de fondo de la pagina*/
+body {
+  background-color: #090d16;
+}
+
+/*Aspectos generales de las imagenes*/
+img {
+  width: 100%;
+  max-width: 1300px;
+  height: auto;
+  display: block;
+  margin: 0.5em auto;
+}
+
+/*Permite que el sitio sea responsive*/
+@media (max-width: 600px) {
+  .botonera {
+    flex-direction: column;
+  }
+
+  .botonera a {
+    border-color: #0f172a;
+  }
+
+  .imgPrincipal {
+    display: none;
+  }
+
+  .imgResponsive {
+    display: block;
+  }
+}
